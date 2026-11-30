@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Noto Sans Telugu", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
+  --color-cream: #FBF7F0;
+  --color-cream-surface: #F4EDE1;
+  --color-maroon: #7A1C24;
+  --color-maroon-dark: #5C1219;
+  --color-marigold: #E09100;
+  --color-marigold-soft: #FDF3DC;
+  --color-ink: #241715;
+  --color-ink-muted: #63514D;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #FBF7F0;
+    color: #241715;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

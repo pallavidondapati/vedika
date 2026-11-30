@@ -1,0 +1,6 @@
+{
+  "name": "Vedika: Plan Your Function by Speaking",
+  "description": "Voice-first function and catering planner in English and Telugu using the browser Web Speech API.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
